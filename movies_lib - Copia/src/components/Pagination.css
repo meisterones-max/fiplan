@@ -1,0 +1,33 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.pagination button {
+  background-color: #1c1c1c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition:  0.3s;
+}
+
+.pagination button:hover {
+  background-color: #333;
+}
+
+.pagination button.active {
+  background-color: #f39c12;
+  color: black;
+}
+
+.pagination .dots {
+  color: #999;
+  padding: 0.5rem 1rem;
+}

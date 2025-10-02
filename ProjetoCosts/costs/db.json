@@ -1,0 +1,62 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Infraestrutura",
+      "budget": "1000",
+      "category": {
+        "id": "1",
+        "name": "Infraestrutura"
+      },
+      "cost": 500,
+      "services": [
+        {
+          "name": "Consultoria",
+          "cost": "500",
+          "description": "Consultoria com Afonso billar",
+          "id": "8eca7db2-789e-42b6-8432-1f68decf9e15"
+        }
+      ]
+    },
+    {
+      "id": "4fda",
+      "name": "MARKETING",
+      "budget": "4000",
+      "category": {
+        "id": "3",
+        "name": "Desing"
+      },
+      "cost": 0,
+      "services": []
+    },
+    {
+      "id": "532d",
+      "name": "Controle de dados",
+      "budget": "500",
+      "category": {
+        "id": "1",
+        "name": "Infraestrutura"
+      },
+      "cost": null,
+      "services": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Infraestrutura"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Desing"
+    },
+    {
+      "id": "4",
+      "name": "Planejamento"
+    }
+  ]
+}
